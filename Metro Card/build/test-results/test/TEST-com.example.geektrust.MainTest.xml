@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.geektrust.MainTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2022-12-04T15:00:18" hostname="IN-5CG1416CVG" time="0.245">
+  <properties/>
+  <testcase name="testCheckInSeniorCitizenCentral()" classname="com.example.geektrust.MainTest" time="0.153"/>
+  <testcase name="testBalance()" classname="com.example.geektrust.MainTest" time="0.002"/>
+  <testcase name="testPrintSummary()" classname="com.example.geektrust.MainTest" time="0.04"/>
+  <testcase name="testCheckInAdultNoBalance()" classname="com.example.geektrust.MainTest" time="0.001"/>
+  <testcase name="testCheckInAdultAirport()" classname="com.example.geektrust.MainTest" time="0.001"/>
+  <testcase name="testCheckInKidAirport()" classname="com.example.geektrust.MainTest" time="0.002"/>
+  <testcase name="testCheckInAdultReturnJourney()" classname="com.example.geektrust.MainTest" time="0.006"/>
+  <testcase name="testCheckInSeniorCitizenAirport()" classname="com.example.geektrust.MainTest" time="0.003"/>
+  <testcase name="testCheckInAdultNoBalanceReturnJourney()" classname="com.example.geektrust.MainTest" time="0.003"/>
+  <testcase name="testCheckInAdultCentral()" classname="com.example.geektrust.MainTest" time="0.001"/>
+  <testcase name="testCheckInKidCentral()" classname="com.example.geektrust.MainTest" time="0.001"/>
+  <system-out><![CDATA[TOTAL_COLLECTION	CENTRAL	457	50
+PASSENGER_TYPE_SUMMARY
+ADULT	2
+SENIOR_CITIZEN	1
+TOTAL_COLLECTION	AIRPORT	252	100
+PASSENGER_TYPE_SUMMARY
+ADULT	1
+KID	1
+SENIOR_CITIZEN	1
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
